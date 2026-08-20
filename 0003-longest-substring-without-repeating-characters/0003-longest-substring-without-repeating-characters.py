@@ -1,6 +1,6 @@
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
-        max = 0
+        maxLength = 0
 
         for i in range(len(s)):
             seen = set()
@@ -14,7 +14,7 @@ class Solution:
                     length += 1
                 else:
                     break
-                    
-            max = length if length > max else max
+
+            maxLength = length if length > maxLength else maxLength
         
-        return max
+        return maxLength
