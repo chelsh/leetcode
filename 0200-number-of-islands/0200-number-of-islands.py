@@ -9,6 +9,7 @@ class Solution:
             for c in range(n):
                 if grid[r][c] == "1":
                     count += 1
+                    grid[r][c] = "0"
                     q.append((r,c))
                     while q:
                         cr, cc = q.popleft()
